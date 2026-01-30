@@ -216,4 +216,3 @@ export default function ScanPage() {
 
 // Re-using components from existing layout but adding local imports/definitions for clarity if needed.
 // However, since I'm using the standard Sidebar and Navbar, it should be fine.
-import { MapPin } from 'lucide-react';

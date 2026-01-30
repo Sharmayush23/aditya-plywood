@@ -184,4 +184,4 @@ export default function DealersPage() {
     );
 }
 
-import { User, CheckCircle } from 'lucide-react';
+
