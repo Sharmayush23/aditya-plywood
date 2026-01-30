@@ -14,7 +14,8 @@ import {
     Box,
     BadgeCheck,
     Maximize,
-    Factory
+    Factory,
+    Plus
 } from 'lucide-react';
 
 interface Props {

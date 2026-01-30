@@ -12,7 +12,8 @@ import {
     Truck,
     Store,
     UserCheck,
-    AlertCircle
+    AlertCircle,
+    MapPin
 } from 'lucide-react';
 import { Sidebar } from '@/components/layout/Sidebar';
 import { Navbar } from '@/components/layout/Navbar';
@@ -146,8 +147,8 @@ export default function ScanPage() {
                                                 key={cp.id}
                                                 onClick={() => setSelectedCheckpoint(cp.id as Checkpoint)}
                                                 className={`flex items-center justify-between p-4 rounded-xl border transition-smooth text-left hover-lift ${isSelected
-                                                        ? 'bg-sunrise-gradient border-transparent text-white shadow-sunrise'
-                                                        : 'bg-white border-gray-200 text-gray-700'
+                                                    ? 'bg-sunrise-gradient border-transparent text-white shadow-sunrise'
+                                                    : 'bg-white border-gray-200 text-gray-700'
                                                     }`}
                                             >
                                                 <div className="flex items-center gap-4">
@@ -185,8 +186,8 @@ export default function ScanPage() {
                                         disabled={!selectedCheckpoint || (selectedCheckpoint === 'dispatch' && !dealer)}
                                         onClick={handleConfirm}
                                         className={`w-full py-4 rounded-xl font-bold text-lg shadow-lg flex items-center justify-center gap-2 transition-smooth ${!selectedCheckpoint || (selectedCheckpoint === 'dispatch' && !dealer)
-                                                ? 'bg-gray-200 text-gray-400 cursor-not-allowed shadow-none'
-                                                : 'bg-sunrise-gradient text-white hover:shadow-sunrise-lg active:scale-95'
+                                            ? 'bg-gray-200 text-gray-400 cursor-not-allowed shadow-none'
+                                            : 'bg-sunrise-gradient text-white hover:shadow-sunrise-lg active:scale-95'
                                             }`}
                                     >
                                         CONFIRM & SAVE

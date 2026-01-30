@@ -11,12 +11,13 @@ import {
     MessageSquare,
     Truck,
     MapPin,
-    Calendar
+    Calendar,
+    Package,
+    UserCheck
 } from 'lucide-react';
 import Link from 'next/link';
 import { Sidebar } from '@/components/layout/Sidebar';
 import { Navbar } from '@/components/layout/Navbar';
-import { use } from 'react';
 
 const journeyData = [
     { checkpoint: 'Manufacturing', status: 'Completed', date: 'Jan 15, 2024', time: '2:30 PM', user: 'Ramesh Kumar', duration: 'Started', remarks: 'Quality batch #45', icon: CheckCircle2 },
@@ -186,4 +187,3 @@ export default function JourneyPage({ params }: { params: Promise<{ id: string }
     );
 }
 
-import { Package, UserCheck } from 'lucide-react';

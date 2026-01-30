@@ -13,7 +13,9 @@ import {
     Search,
     MoreVertical,
     ExternalLink,
-    Target
+    Target,
+    User,
+    CheckCircle
 } from 'lucide-react';
 import { Sidebar } from '@/components/layout/Sidebar';
 import { Navbar } from '@/components/layout/Navbar';
